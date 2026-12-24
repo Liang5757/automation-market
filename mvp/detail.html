@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日黄金价格新闻 · Automation Market</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body data-page="detail">
+  <header class="site-header shell">
+    <a class="brand" href="./"><span class="brand-mark">◢</span> Automation Market</a>
+    <nav aria-label="主导航"><a href="./">探索</a><a href="./#how-it-works">使用指南</a></nav>
+    <span class="header-note">本地 MVP · 未公开上架</span>
+  </header>
+
+  <main class="shell detail-main">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="./">全部任务</a><span>/</span><span>财经</span><span>/</span><span>每日黄金价格新闻</span></nav>
+    <div class="detail-intro"><div><p class="eyebrow">财经 · 黄金 · 每日更新</p><h1>每日黄金价格新闻</h1><p class="detail-lead">从公开来源核验金价和关键新闻，生成带走势图与条件化预测的中文简报。</p><div class="meta-line"><span>每天 18:00</span><span>公开网页</span><span>无需指定项目</span><span>v0.1.0 · MVP</span></div></div><div class="intro-stamp" aria-hidden="true">Au</div></div>
+
+    <div class="detail-layout">
+      <div class="detail-column">
+        <section class="panel" aria-labelledby="preview-title">
+          <div class="panel-title"><div><p class="eyebrow">输出预览</p><h2 id="preview-title">你将收到什么</h2></div><span class="badge">结构示意 · 非实时行情</span></div>
+          <div class="sample-report">
+            <div class="sample-head"><strong>黄金市场日报</strong><span>日期与来源将在运行时填写</span></div>
+            <p>国际现货金：待核验　·　人民币参考价：待核验　·　美联储概率：待核验</p>
+            <div class="chart" role="img" aria-label="走势图结构示意：历史收盘、盘中报价、历史预测复盘及未来情景区间，无真实数值">
+              <svg class="chart-svg" viewBox="0 0 680 180" preserveAspectRatio="none" aria-hidden="true"><path d="M12 138 H668 M12 92 H668 M12 46 H668" stroke="#fff" stroke-opacity=".09"/><path d="M12 92 L82 72 L152 85 L222 60 L292 76 L362 48 L432 68" fill="none" stroke="#72cfcc" stroke-width="3" stroke-linejoin="round"/><path d="M432 68 L500 52 L574 73 L660 62 L660 108 L574 112 L500 96 L432 68 Z" fill="#b998ff" fill-opacity=".13"/><path d="M432 68 L500 74 L574 91 L660 83" fill="none" stroke="#b998ff" stroke-width="3" stroke-dasharray="8 6" stroke-linejoin="round"/><circle cx="432" cy="68" r="5" fill="#72cfcc"/><path d="M420 86 L427 79 L434 86 L427 93 Z" fill="#e6bc75"/><path d="M432 15 V163" stroke="#fff" stroke-opacity=".28" stroke-dasharray="4 4"/></svg>
+              <div class="chart-legend"><span>● 历史收盘</span><span>◆ 盘中报价</span><span>┄ 情景预测与区间</span></div>
+            </div>
+            <div class="sample-grid"><div><small>关键新闻</small><strong>3–5 条，逐条附日期和链接</strong></div><div><small>未来 3 个交易日</small><strong>中枢、区间、依据和失效条件</strong></div><div><small>预测复盘</small><strong>原预测与实价同图对比</strong></div></div>
+          </div>
+          <p class="fine-print">本区只展示结果结构，不含当前报价、真实预测或投资建议。实际数据须在运行时逐项核验。</p>
+        </section>
+
+        <section class="panel" aria-labelledby="workflow-title"><p class="eyebrow">任务内容</p><h2 id="workflow-title">任务会如何工作</h2><div class="feature-list"><div><span class="feature-number">01</span><div><h3>核验公开数据</h3><p>交叉查看黄金报价、汇率、美联储资料和当天新闻；缺失数据明确标注。</p></div></div><div><span class="feature-number">02</span><div><h3>输出简报与图表</h3><p>汇总消息与风险点，在同一张图里区分历史收盘、盘中数据和未来情景。</p></div></div><div><span class="feature-number">03</span><div><h3>复盘已发布预测</h3><p>从新任务自己的记忆读取过去记录，比较原预测和实价；缺失记录不补造。</p></div></div></div></section>
+
+        <section class="panel" aria-labelledby="prompt-title"><div class="panel-title"><div><p class="eyebrow">可审阅原文</p><h2 id="prompt-title">完整任务指令</h2></div><span id="prompt-size" class="muted"></span></div><p class="muted">此处展示包内实际指令；安装时会核对同一份文件。</p><details class="prompt-details"><summary>展开完整指令</summary><pre id="full-prompt">正在读取任务包…</pre></details></section>
+
+        <section class="panel" aria-labelledby="req-title"><p class="eyebrow">安装前核对</p><h2 id="req-title">依赖与访问范围</h2><div class="info-grid"><div><h3>运行环境</h3><p>Codex 桌面端本地任务；原任务无需指定项目。建议每天 18:00，接收者需确认自己的时区。</p></div><div><h3>需要的能力</h3><p>公开网页核验、内联图表生成，以及新任务自己的自动化记忆用于预测复盘。</p></div><div><h3>数据范围</h3><p>读取公开行情与新闻；向任务结果输出图文，并写入新任务自己的预测记录。</p></div><div><h3>未随包转移</h3><p>原任务 ID、历史报价与预测、运行记录、凭据和个人配置均不包含在内。</p></div></div></section>
+
+        <section class="panel" aria-labelledby="version-title"><p class="eyebrow">来源与状态</p><h2 id="version-title">版本说明</h2><p>这份规则来自当前设备上的黄金定时任务，仅用于本地 MVP 验证，尚未经过公开投稿和跨设备审核。首次实际运行、图表生成与记忆写入仍需单独验证。</p><p class="fine-print">原任务保持原状；新装副本独立管理。预测仅作为条件化情景，不代表实时报价或确定性结论。</p></section>
+      </div>
+
+      <aside class="install-panel" aria-labelledby="install-title"><p class="eyebrow">快捷安装 · 本地验证</p><h2 id="install-title">交给 Codex 创建</h2><p>先查看任务包，再在 Codex 中核对并创建暂停副本。</p><a id="install-link" class="button button-light install-button" href="#" aria-disabled="true">正在准备安装入口…</a><button id="copy-install" class="button button-dark install-button" type="button" disabled>复制安装请求</button><a class="button button-outline install-button" href="./download/gold-daily.zip">下载任务包 ZIP</a><p id="install-status" class="install-status" role="status">安装入口不会自动发送指令或启用任务。</p><div class="install-divider"></div><ol class="install-steps"><li><strong>检查</strong><span>核对指令、时间、时区和运行范围。</span></li><li><strong>发送</strong><span>点击入口后，在 Codex 新对话中发送预填请求。</span></li><li><strong>确认</strong><span>明确确认创建，再回读任务是否暂停。</span></li></ol><div class="install-note">已在本机验证：能创建与原任务规则一致的暂停副本。深链打开、跨设备安装和首次运行尚待验证。</div></aside>
+    </div>
+  </main>
+  <footer class="site-footer shell"><span>Automation Market · 本地可行性样例</span><span>不提供实时金价或投资建议</span></footer>
+</body>
+</html>

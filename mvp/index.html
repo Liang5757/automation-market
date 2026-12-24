@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automation Market · MVP</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header shell">
+    <a class="brand" href="./"><span class="brand-mark">◢</span> Automation Market</a>
+    <nav aria-label="主导航"><a class="active" href="./">探索</a><a href="#how-it-works">使用指南</a></nav>
+    <span class="header-note">本地 MVP · 未公开上架</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">公开规则 · 本地安装 · 自己管理</p>
+        <h1 id="hero-title">把好用的定时任务，<br>交到更多人手里。</h1>
+        <p>先看清指令、依赖和输出，再让 Codex 创建一份独立的暂停副本。</p>
+        <a class="button button-light" href="#catalog">查看任务 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="orbit-core">Au</span></div>
+    </section>
+
+    <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-head"><div><p class="eyebrow">精选任务 · 01</p><h2 id="catalog-title">自动化目录</h2></div><span class="muted">当前仅展示 1 个可行性样例</span></div>
+      <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索任务名称或标签" aria-label="搜索任务"></label><span class="filter-pill">全部任务 <span>1</span></span></div>
+      <div id="catalog-grid" class="card-grid">
+        <a class="task-card" href="./detail.html">
+          <div class="card-top"><span class="category">财经 · 公开数据</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          <div class="gold-emblem" aria-hidden="true">Au</div>
+          <h3>每日黄金价格新闻</h3>
+          <p>核验行情与新闻，输出中文简报、走势和情景预测。</p>
+          <div class="card-footer"><span>每天 18:00</span><span>查看详情 →</span></div>
+        </a>
+      </div>
+      <p id="no-results" class="empty" hidden>没有匹配的任务。请换个关键词。</p>
+    </section>
+
+    <section id="how-it-works" class="steps-section" aria-labelledby="steps-title">
+      <div class="section-head"><div><p class="eyebrow">安装流程</p><h2 id="steps-title">先核对，再创建</h2></div></div>
+      <div class="steps-grid"><div><strong>01</strong><h3>查看任务包</h3><p>阅读完整指令、依赖、访问范围与示例输出。</p></div><div><strong>02</strong><h3>交给 Codex 核对</h3><p>快捷入口打开待发送的安装请求，由你确认时间和配置。</p></div><div><strong>03</strong><h3>检查暂停副本</h3><p>创建后回读任务状态；首次运行由你决定何时启用。</p></div></div>
+    </section>
+  </main>
+  <footer class="site-footer shell"><span>Automation Market · 本地可行性样例</span><span>不提供实时金价或投资建议</span></footer>
+</body>
+</html>

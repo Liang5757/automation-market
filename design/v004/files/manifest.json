@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "gold-daily",
+  "version": "0.1.0",
+  "title": "每日黄金价格新闻",
+  "summary": "核验公开黄金行情与新闻，生成中文简报、走势示意和带条件的情景预测。",
+  "category": "财经",
+  "tags": ["黄金", "新闻", "图表", "预测复盘"],
+  "origin": "用户当前本地任务的规则副本",
+  "reviewStatus": "MVP 验证中，未公开上架",
+  "platform": "Codex 桌面端本地定时任务",
+  "target": "无需指定项目",
+  "schedule": {
+    "frequency": "daily",
+    "time": "18:00",
+    "sourceDeviceTimezone": "Asia/Shanghai",
+    "timezoneNote": "原任务按本机时间调度；安装时须确认接收者时区。"
+  },
+  "requirements": [
+    "可访问并核验公开网页来源",
+    "可生成并内联图表",
+    "可使用新任务自身的自动化记忆进行预测复盘"
+  ],
+  "dataSources": ["公开行情", "财经新闻", "美联储与期货市场公开资料"],
+  "access": ["公开网页读取", "新任务自身的记忆文件写入"],
+  "output": "中文简报与内联图表",
+  "modelAtExtraction": "gpt-6-luna",
+  "reasoningEffortAtExtraction": "high",
+  "sourcePromptSha256": "c887a4cfb87c829e68aeaa1c923aee0f7b8157d654815adae7408dd47ff189a6",
+  "omittedFromPackage": ["原任务 ID", "运行历史", "历史预测记忆", "个人配置与凭据"],
+  "installMode": "Codex 新对话核对后创建暂停副本",
+  "verification": "本机已验证可创建相同指令与计划的暂停副本；首次实际运行和跨设备安装待验证。"
+}
